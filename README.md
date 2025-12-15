@@ -4,14 +4,17 @@ CSCI 5117, Fall 2025, [assignment description](https://canvas.umn.edu/courses/51
 
 ## App Info:
 
-* Team Name: TODO
-* App Name: TODO
-* App Link: <https://TODO.com/>
+* Team Name: Very Tired
+* App Name: TrailLens
+* App Link: <https://very-tired-project-2.web.app/>
+* LucidSpark: <https://lucid.app/lucidspark/efbdc8f9-d48d-4787-b2c0-7fa831dff212/edit?invitationId=inv_b3eeaf56-86ec-49b5-be63-04101f93399b>
 
 ### Students
 
-* First Last, x500@umn.edu
-* ...
+* Alex Knusel, knuse001@umn.edu
+* Sam Bassan, bassa050@umn.edu
+* Shuo Jiang, jian1105@umn.edu
+* David Tomlinson, tomli104@d.umn.edu
 
 
 ## Key Features
@@ -33,10 +36,8 @@ Which (if any) progressive web app feature(s) does your app support?
 
 ## Mockup images
 
-**[Add images/photos that show your mockup](https://stackoverflow.com/questions/10189356/how-to-add-screenshot-to-readmes-in-github-repository) along with a very brief caption:**
-
-![](https://media.giphy.com/media/26ufnwz3wDUli7GU0/giphy.gif)
-
+TrailLens is a website for tracking hikes and viewing your previous hikes. Our mockup shows all of the main pages and features. We opted for a highly extensible view and are relying on the Beufy (built on top of Bulma) component library to help us easily scale to a desktop view, which is why we did not mock the desktop view.
+![CSCI5117 Project 2](https://github.com/csci5117f25/project-2-very-tired-1/blob/main/mockup.svg?raw=true)
 
 ## Testing Notes
 
